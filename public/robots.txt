@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cristian-encarnacion.github.io/quicklink_website/sitemap.xml

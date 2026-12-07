@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Colores — tema claro */
+  --color-bg-light: #f7f6fc;
+  --color-text-light: #181720;
+  --color-muted-light: #524f66;
+  --color-border-light: #dcd9ee;
+  --color-surface-light: #efedf8;
+  --color-gradient-light-end: #e4e1f4;
+
+  /* Colores — tema oscuro */
+  --color-bg-dark: #16151c;
+  --color-text-dark: #f3f2f8;
+  --color-muted-dark: #a4a1b5;
+  --color-muted-dark-light: #b4b1c5;
+  --color-border-dark: #2a2836;
+  --color-border-surface-dark: #323042;
+  --color-decoration-dark: #3a374b;
+  --color-surface-dark: #201e29;
+  --color-gradient-dark-end: #181620;
+
+  /* Colores primarios */
+  --color-primary: #5538db;
+  --color-primary-hover: #482dc4;
+  --color-primary-dark: #856cf5;
+  --color-primary-hover-dark: #957ff7;
+  --color-primary-text-dark: #12101a;
+  --color-accent-dark: #a896ff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
