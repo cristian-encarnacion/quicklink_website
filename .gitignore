@@ -1,0 +1,42 @@
+# Dependencias
+node_modules/
+.pnpm-store/
+
+# Build / deploy
+dist/
+.wrangler/
+*.tsbuildinfo
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Lockfiles de otros gestores (el proyecto usa pnpm)
+package-lock.json
+yarn.lock
+
+# Paquetes que van a GitHub Releases, no al repo
+*.deb
+*.rpm
+*.AppImage
+*.appimage
+release/
+
+# Logs
+*.log
+pnpm-debug.log*
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Herramientas de agentes y editores
+.opencode/
+.claude/
+.cursor/
+.windsurf/

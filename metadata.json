@@ -1,0 +1,6 @@
+{
+  "name": "QuickLink",
+  "description": "Gestor de escritorio para archivos .AppImage en Linux. Importa, organiza accesos en el menú, edita íconos, actualiza versiones y ejecuta sin FUSE 2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
