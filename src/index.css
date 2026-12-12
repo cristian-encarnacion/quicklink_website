@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Light mode — Architectural Alabaster & Cool Slate */
+  --color-bg-light: #f9fafb;
+  --color-surface-light: #ffffff;
+  --color-surface-muted-light: #f1f5f9;
+  --color-text-light: #0b0f19;
+  --color-muted-light: #475569;
+  --color-border-light: rgba(15, 23, 42, 0.09);
+
+  /* Dark mode — Precision Obsidian & Deep Slate */
+  --color-bg-dark: #090b10;
+  --color-surface-dark: #11141d;
+  --color-surface-muted-dark: #161b26;
+  --color-text-dark: #f8fafc;
+  --color-muted-dark: #94a3b8;
+  --color-muted-dark-light: #cbd5e1;
+  --color-border-dark: rgba(255, 255, 255, 0.08);
+  --color-border-surface-dark: rgba(255, 255, 255, 0.11);
+
+  /* Electric Cobalt Primary Accent */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-dark: #3b82f6;
+  --color-primary-hover-dark: #60a5fa;
+  --color-accent-text-dark: #60a5fa;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.studio-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.dark .studio-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
