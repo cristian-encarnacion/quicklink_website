@@ -13,6 +13,10 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 - `package.json` declara licencia MIT y el rango de Node.js coincide con el requerido por Vite.
 - README: árbol de archivos actualizado con `pnpm-lock.yaml`.
 
+### Eliminado
+
+- `metadata.json`, residuo de AI Studio sin uso en el sitio.
+
 ## [1.3.0] — 2026-12-12
 
 ### Añadido
