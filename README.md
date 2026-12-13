@@ -19,7 +19,7 @@ Está construido como una aplicación estática con **React 19**, **Vite 8**, **
 ## Requisitos previos
 
 - **Node.js** `^20.19.0` o `>=22.12.0`
-- **pnpm** `12.23.0` (o compatible)
+- **pnpm** `12.26.0` (versión fijada en los workflows de CI)
 
 ---
 
@@ -128,7 +128,8 @@ https://github.com/cristian-encarnacion/quicklink_website/releases/download/v1.3
 │   └── main.tsx                    # Punto de entrada React
 ├── .env.example                    # Plantilla de variables públicas opcionales
 ├── index.html                      # Documento raíz y metadatos OpenGraph
-├── package.json                    # Dependencias y scripts del proyecto
+├── package.json                    # Dependencias, versión y scripts del proyecto
+├── pnpm-lock.yaml                  # Lockfile reproducible de pnpm
 ├── pnpm-workspace.yaml             # Configuración de builds para pnpm
 ├── tsconfig.json                   # Configuración de TypeScript
 └── vite.config.ts                  # Configuración de Vite y ruta base

@@ -4,6 +4,15 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo.
 
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y el proyecto usa [versionado semántico](https://semver.org/lang/es/).
 
+## [Unreleased]
+
+### Cambiado
+
+- Versión de pnpm sincronizada a `12.26.0` en README y workflows de GitHub Actions.
+- CI y despliegue instalan con `pnpm install --frozen-lockfile` para respetar `pnpm-lock.yaml`.
+- `package.json` declara licencia MIT y el rango de Node.js coincide con el requerido por Vite.
+- README: árbol de archivos actualizado con `pnpm-lock.yaml`.
+
 ## [1.3.0] — 2026-12-12
 
 ### Añadido
